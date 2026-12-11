@@ -1,0 +1,12 @@
+# Exact package versions of the reported run (Python 3.13, Linux). Needs Python >= 3.12.
+#   pip install -r requirements.txt
+#   pip install -e ".[dev]"
+numpy==2.5.1
+scipy==1.18.0
+pandas==3.0.5
+scikit-learn==1.8.0
+nilearn==0.14.1
+nibabel==5.5.0
+matplotlib==3.11.1
+joblib==1.5.3
+PyYAML==6.0.3

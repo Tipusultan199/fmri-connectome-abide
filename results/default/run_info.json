@@ -1,0 +1,29 @@
+{
+  "name": "default",
+  "version": "1.0.0",
+  "report_generated": "2026-12-11 20:32 UTC",
+  "git_commit": null,
+  "best_pipeline": {
+    "atlas": "cc200",
+    "kind": "tangent",
+    "classifier": "linear_svm",
+    "selected_on": "highest mean balanced accuracy under stratified k-fold CV",
+    "params": {
+      "C": 0.0001
+    }
+  },
+  "n_subjects": 805,
+  "environment": {
+    "python": "3.13.0",
+    "platform": "Linux x86_64",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "3.0.5",
+    "sklearn": "1.8.0",
+    "nilearn": "0.14.1",
+    "nibabel": "5.5.0",
+    "matplotlib": "3.11.1",
+    "joblib": "1.5.3",
+    "yaml": "6.0.3"
+  }
+}

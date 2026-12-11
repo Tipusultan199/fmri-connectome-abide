@@ -1,0 +1,32 @@
+# Downloaded data and caches (ABIDE data are never committed)
+data/
+
+# Cluster job logs
+logs/
+
+# Run outputs: keep the report, figures and tables; drop bulky raw files and test runs
+results/*/raw/
+results/*/run.log
+results/smoke/
+results/quick/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives used to move code and results to and from the cluster
+*.zip
+*.tar.gz

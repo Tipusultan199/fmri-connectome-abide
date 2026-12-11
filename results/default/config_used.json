@@ -1,0 +1,105 @@
+{
+  "name": "default",
+  "seed": 42,
+  "n_jobs": -1,
+  "output_dir": "results",
+  "data": {
+    "source": "abide",
+    "data_dir": "data",
+    "pipeline": "cpac",
+    "band_pass_filtering": true,
+    "global_signal_regression": false,
+    "quality_checked": true,
+    "atlases": [
+      "cc200",
+      "aal",
+      "ho"
+    ],
+    "n_subjects": null,
+    "min_timepoints": 50,
+    "max_flat_roi_fraction": 0.05,
+    "synthetic": {
+      "n_subjects": 120,
+      "n_sites": 4,
+      "regions": {
+        "toy20": 20,
+        "toy30": 30
+      },
+      "min_timepoints": 80,
+      "max_timepoints": 120,
+      "effect_size": 0.12,
+      "motion_effect": 0.5,
+      "inject_flat_rois": true,
+      "seed": 0
+    }
+  },
+  "cv": {
+    "schemes": [
+      "stratified",
+      "loso"
+    ],
+    "n_splits": 10,
+    "n_repeats": 5,
+    "inner_splits": 5,
+    "selection_metric": "roc_auc",
+    "n_bootstrap": 2000
+  },
+  "models": {
+    "kinds": [
+      "correlation",
+      "partial correlation",
+      "tangent"
+    ],
+    "classifiers": [
+      "logistic_l2",
+      "linear_svm",
+      "ridge",
+      "random_forest"
+    ],
+    "logistic_C": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "svm_C": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01,
+      0.1
+    ],
+    "ridge_alpha": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0
+    ],
+    "rf_n_estimators": 500
+  },
+  "baselines": {
+    "enabled": true
+  },
+  "permutation": {
+    "enabled": true,
+    "n_permutations": 1000,
+    "within_site": true
+  },
+  "robustness": {
+    "enabled": true,
+    "variants": [
+      "deconfound",
+      "combat"
+    ]
+  },
+  "interpret": {
+    "enabled": true,
+    "top_k_edges": 20,
+    "top_k_rois": 15
+  }
+}

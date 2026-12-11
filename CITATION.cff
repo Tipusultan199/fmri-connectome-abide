@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the ABIDE and PCP papers."
+title: "abide-connectome: a leakage-aware benchmark of resting-state fMRI connectome classifiers for autism (ABIDE I)"
+authors:
+  - family-names: Sultan
+    given-names: Tipu
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/Tipusultan199/fmri-connectome-abide"
+keywords:
+  - fMRI
+  - functional connectivity
+  - autism
+  - ABIDE
+  - machine learning
+references:
+  - type: article
+    title: "The autism brain imaging data exchange: towards a large-scale evaluation of the intrinsic brain architecture in autism"
+    authors:
+      - family-names: Di Martino
+        given-names: Adriana
+    journal: Molecular Psychiatry
+    volume: 19
+    start: 659
+    end: 667
+    year: 2014
+  - type: article
+    title: "Deriving reproducible biomarkers from multi-site resting-state data: An Autism-based example"
+    authors:
+      - family-names: Abraham
+        given-names: Alexandre
+    journal: NeuroImage
+    volume: 147
+    start: 736
+    end: 745
+    year: 2017
